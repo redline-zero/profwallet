@@ -1,0 +1,8 @@
+{
+  "appId": "com.limbo.profwallet",
+  "appName": "ProfWallet",
+  "webDir": "www",
+  "backgroundColor": "#10161f",
+  "ios": { "contentInset": "never", "backgroundColor": "#10161f" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
